@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Fantasia</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: #4a90e2;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        .hero {
+            background: url('https://via.placeholder.com/1600x600') center/cover no-repeat;
+            height: 350px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 1px 1px 8px rgba(0,0,0,0.7);
+            font-size: 2.2rem;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="#ristorante">Ristorante</a>
+        <a href="#camere">Camere</a>
+        <a href="#servizi">Servizi</a>
+        <a href="#contatti">Contatti</a>
+    </nav>
+</header>
+
+<div class="hero">Hotel Fantasia</div>
+
+<section id="ristorante">
+    <h2>🍽 Ristorante</h2>
+    <p>
+        Il nostro ristorante offre piatti della cucina mediterranea con ingredienti freschi e locali. 
+        Specialità del giorno: spaghetti alla fantasia, risotto del mare, e dolci fatti in casa.
+    </p>
+</section>
+
+<section id="camere">
+    <h2>🛏 Camere</h2>
+    <p>
+        Le camere sono moderne e confortevoli, ideali per famiglie o coppie. Disponiamo di:
+    </p>
+    <ul>
+        <li>Camere matrimoniali</li>
+        <li>Camere singole</li>
+        <li>Suite panoramiche</li>
+    </ul>
+</section>
+
+<section id="servizi">
+    <h2>✨ Servizi</h2>
+    <ul>
+        <li>Wi-Fi gratuito</li>
+        <li>Parcheggio privato</li>
+        <li>Piscina e spa</li>
+        <li>Colazione inclusa</li>
+        <li>Reception 24/7</li>
+    </ul>
+</section>
+
+<section id="contatti">
+    <h2>📞 Contatti</h2>
+    <p>
+        Telefono: <a href="tel:+390123456789">+39 012 345 6789</a><br>
+        Email: <a href="mailto:info@hotelfantasia.it">info@hotelfantasia.it</a><br>
+        Indirizzo: Via Esempio 99, Città Fantasia<br>
+        WhatsApp: <a href="https://wa.me/390123456789" target="_blank">Scrivici su WhatsApp</a>
+    </p>
+</section>
+
+<footer>
+    © 2025 Hotel Fantasia – Tutti i diritti riservati
+</footer>
+
+</body>
+</html>
+
